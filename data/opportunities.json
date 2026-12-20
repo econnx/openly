@@ -352,6 +352,43 @@
  },
  {
   "type": "internship",
+  "title": "Cambridge Amgen Scholars Programme 2027",
+  "organizer": "University of Cambridge / Amgen Foundation",
+  "summary_en": "This eight-week summer research programme allows undergraduate students from across Europe to conduct hands-on laboratory research at the University of Cambridge. Participants gain practical scientific research experience and receive financial support.",
+  "summary_uk": "Ця восьмитижнева літня дослідницька програма дає змогу студентам бакалаврату з усієї Європи проводити практичні лабораторні дослідження в Кембриджському університеті. Учасники отримують практичний досвід наукової роботи та фінансову підтримку.",
+  "host_countries": [
+   "GB"
+  ],
+  "citizenship": [
+   "EU",
+   "EEA"
+  ],
+  "levels": [
+   "bachelor"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "stem",
+   "health"
+  ],
+  "funding": "full",
+  "benefit_en": "Funded 8-week research placement at Cambridge",
+  "benefit_uk": "Фінансоване 8-тижневе дослідницьке стажування в Кембриджі",
+  "deadline": "2027-02-01",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.85,
+  "id": "cambridge-amgen-scholars-programme-2027",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027/",
+  "image": null,
+  "found_at": "2026-12-20T20:05:16+00:00"
+ },
+ {
+  "type": "internship",
   "title": "Jewish Healthcare Foundation Summer Internship Program",
   "organizer": "Jewish Healthcare Foundation",
   "summary_en": "A 12-week paid internship in Pittsburgh for graduate students to gain experience in healthcare innovation, policy, and philanthropy. Participants work on real-world projects and receive professional mentorship.",
