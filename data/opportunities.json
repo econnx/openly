@@ -191,6 +191,87 @@
   "found_at": "2026-12-20T19:19:59+00:00"
  },
  {
+  "type": "competition",
+  "title": "Sony World Photography Awards",
+  "organizer": "World Photography Organisation",
+  "summary_en": "This global photography competition offers cash prizes, Sony digital imaging equipment, and international exhibition exposure. It is open to photographers worldwide across various categories and experience levels.",
+  "summary_uk": "Цей всесвітній фотоконкурс пропонує грошові призи, фотообладнання від Sony та участь у міжнародних виставках. Взяти участь можуть фотографи з усього світу в різних категоріях та з будь-яким рівнем досвіду.",
+  "host_countries": [
+   "ONLINE"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "school",
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "arts",
+   "media"
+  ],
+  "funding": "prize",
+  "benefit_en": "Cash prizes, Sony digital imaging equipment, and global exposure",
+  "benefit_uk": "Грошові призи, фотообладнання Sony та всесвітнє визнання",
+  "deadline": "2027-01-12",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.8,
+  "id": "sony-world-photography-awards",
+  "source": "mladiinfo",
+  "source_name": "Mladiinfo",
+  "source_url": "https://mladiinfo.eu/2026/06/03/sony-world-photography-awards-4/",
+  "image": null,
+  "found_at": "2026-12-20T20:35:10+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "Bocconi University PhD Fellowships",
+  "organizer": "Bocconi University",
+  "summary_en": "Bocconi University offers 59 fully funded PhD fellowships across various disciplines including economics, business, law, and computer science. The programme is open to international applicants holding or completing a master's degree.",
+  "summary_uk": "Університет Бокконі пропонує 59 повністю фінансованих стипендій для навчання в аспірантурі (PhD) за різними напрямами. Подаватися можуть кандидати з усього світу, які вже мають або завершують здобуття ступеня магістра.",
+  "host_countries": [
+   "IT"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "master",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "business",
+   "economics",
+   "law",
+   "social",
+   "stem",
+   "it"
+  ],
+  "funding": "full",
+  "benefit_en": "Full tuition waiver + €27,000 gross/year",
+  "benefit_uk": "Звільнення від оплати за навчання + 27 000 євро/рік (до сплати податків)",
+  "deadline": "2027-01-18",
+  "start_date": null,
+  "language": "en",
+  "apply_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+  "confidence": 1.0,
+  "id": "bocconi-university-phd-fellowships",
+  "source": "scholars4dev",
+  "source_name": "Scholars4Dev",
+  "source_url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+  "image": null,
+  "found_at": "2026-12-20T20:17:36+00:00"
+ },
+ {
   "type": "course",
   "title": "UNIDIR Women in AI Bootcamp: Nairobi Edition",
   "organizer": "United Nations Institute for Disarmament Research (UNIDIR)",
@@ -427,6 +508,60 @@
   "source_url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
   "image": null,
   "found_at": "2026-12-20T19:13:59+00:00"
+ },
+ {
+  "type": "scholarship",
+  "title": "ASEAN Undergraduate Scholarship at NUS",
+  "organizer": "National University of Singapore",
+  "summary_en": "The ASEAN Undergraduate Scholarship covers full subsidised tuition fees and provides living, accommodation, and computer allowances for Bachelor's degrees at NUS. It is open to outstanding prospective undergraduate students who are citizens of ASEAN member countries (except Singapore).",
+  "summary_uk": "Стипендія ASEAN покриває повну вартість навчання та надає допомогу на проживання й комп'ютер для здобуття ступеня бакалавра в NUS. Вона призначена для видатних майбутніх студентів із країн ASEAN (крім Сінгапуру).",
+  "host_countries": [
+   "SG"
+  ],
+  "citizenship": [
+   "BN",
+   "KH",
+   "ID",
+   "LA",
+   "MY",
+   "MM",
+   "PH",
+   "TH",
+   "TL",
+   "VN"
+  ],
+  "levels": [
+   "school",
+   "bachelor"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any",
+   "stem",
+   "it",
+   "business",
+   "economics",
+   "social",
+   "humanities",
+   "arts",
+   "environment",
+   "media"
+  ],
+  "funding": "full",
+  "benefit_en": "Full tuition + S$5,800/year living allowance + accommodation and computer allowances",
+  "benefit_uk": "Повне покриття навчання + S$5,800/рік на проживання + виплати на житло та комп'ютер",
+  "deadline": "2027-02-17",
+  "start_date": "2027-08-01",
+  "language": "en",
+  "apply_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/asean-undergraduate-scholarship",
+  "confidence": 0.95,
+  "id": "asean-undergraduate-scholarship-at-nus",
+  "source": "scholars4dev",
+  "source_name": "Scholars4Dev",
+  "source_url": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+  "image": null,
+  "found_at": "2026-12-20T20:10:45+00:00"
  },
  {
   "type": "fellowship",

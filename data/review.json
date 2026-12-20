@@ -1,1 +1,43 @@
-[]
+[
+ {
+  "type": null,
+  "title": "International Master in European Project Planning and Management",
+  "organizer": "Pixel",
+  "summary_en": "This master programme trains participants in European project planning and management with a guaranteed internship across Europe. It is aimed at graduates looking to become international project managers.",
+  "summary_uk": "Ця магістерська програма готує фахівців з планування та управління європейськими проєктами й гарантує стажування по всій Європі. Вона орієнтована на випускників, які прагнуть стати міжнародними проєктними менеджерами.",
+  "host_countries": [
+   "IT"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "graduate",
+   "bachelor",
+   "master"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "business",
+   "social"
+  ],
+  "funding": "fee",
+  "benefit_en": "Guaranteed internship in 60+ partner organisations across Europe",
+  "benefit_uk": "Гарантоване стажування у понад 60 партнерських організаціях по всій Європі",
+  "deadline": null,
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.6,
+  "id": "international-master-in-european-project-planning-and-management",
+  "source": "mladiinfo",
+  "source_name": "Mladiinfo",
+  "source_url": "https://mladiinfo.eu/2026/06/04/life-changing-decision-one-master-programme-turns-graduates-international-project-managers/",
+  "image": null,
+  "found_at": "2026-12-20T20:33:31+00:00",
+  "problems": [
+   "unknown type"
+  ]
+ }
+]
