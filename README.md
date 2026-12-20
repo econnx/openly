@@ -17,7 +17,7 @@ sources.yaml → collect → dedupe → AI extract (Ollama) → validate → dat
 ## Run locally
 
 ```bash
-python3.12 -m venv .venv && .venv/bin/pip install httpx beautifulsoup4 feedparser pyyaml lxml
+python3.12 -m venv .venv && .venv/bin/pip install -r pipeline/requirements.txt
 ollama pull gemma4:12b-it-q8_0
 .venv/bin/python -m pipeline.run            # collect
 .venv/bin/python -m pipeline.review         # check the review queue
