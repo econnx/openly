@@ -1,17 +1,17 @@
-"""LLM step: raw candidate text -> structured opportunity card (local Ollama)."""
+"""LLM step: raw candidate text -> structured opportunity card (Ollama locally, Gemini in the cloud)."""
 import json
 import os
 import re
 import time
 from datetime import date
+from functools import cache
 
 import httpx
 
-# OPENLY_LLM=ollama (local Mac) or github (GitHub Models from Actions, uses GITHUB_TOKEN).
+# OPENLY_LLM=ollama (local Mac) or gemini (GitHub Actions, needs GEMINI_API_KEY).
 BACKEND = os.environ.get("OPENLY_LLM", "ollama")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-MODEL = os.environ.get("OPENLY_MODEL", "gemma4:12b-it-q8_0" if BACKEND == "ollama" else "openai/gpt-4.1-mini")
-GITHUB_MODELS = "https://models.github.ai/inference/chat/completions"
+GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 
 
 class RateLimited(Exception):
@@ -59,11 +59,31 @@ Links found in the post:
 """
 
 
+@cache
+def model():
+    if os.environ.get("OPENLY_MODEL"):
+        return os.environ["OPENLY_MODEL"]
+    if BACKEND == "ollama":
+        return "gemma4:12b-it-q8_0"
+    # Google retires model versions often: pick the newest stable Flash available to this key.
+    r = httpx.get(f"{GEMINI}/models", params={"pageSize": 1000}, timeout=30,
+                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+    r.raise_for_status()
+    names = [m["name"].removeprefix("models/") for m in r.json()["models"]
+             if "generateContent" in m.get("supportedGenerationMethods", [])]
+    flash = [n for n in names if re.fullmatch(r"gemini-[\d.]+-flash", n)]
+    pick = max(flash, key=lambda n: [int(x) for x in re.findall(r"\d+", n)], default=None)
+    if not pick:
+        raise RuntimeError(f"no stable Flash model, available: {names}")
+    print(f"Using {pick}")
+    return pick
+
+
 def _chat(prompt):
-    if BACKEND == "github":
-        return _chat_github(prompt)
+    if BACKEND == "gemini":
+        return _chat_gemini(prompt)
     r = httpx.post(f"{OLLAMA}/api/chat", timeout=600, json={
-        "model": MODEL, "stream": False, "think": False,
+        "model": model(), "stream": False, "think": False,
         "options": {"temperature": 0, "num_ctx": 8192},
         "messages": [{"role": "user", "content": prompt}],
     })
@@ -71,23 +91,24 @@ def _chat(prompt):
     return r.json()["message"]["content"]
 
 
-def _chat_github(prompt):
+def _chat_gemini(prompt):
     for attempt in range(3):
-        r = httpx.post(GITHUB_MODELS, timeout=120, headers={
-            "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json",
-        }, json={
-            "model": MODEL, "temperature": 0, "response_format": {"type": "json_object"},
-            "messages": [{"role": "user", "content": prompt}],
+        r = httpx.post(f"{GEMINI}/models/{model()}:generateContent", timeout=120,
+                       headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json={
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
         })
         if r.status_code == 429:
-            wait = int(r.headers.get("retry-after", "60"))
-            if wait > 120 or attempt == 2:
-                raise RateLimited(r.text[:200])
-            time.sleep(wait)
+            if attempt == 2:
+                raise RateLimited(r.text[:300])
+            time.sleep(60)  # per-minute quota; a daily one won't clear and ends the run above
             continue
-        r.raise_for_status()
-        time.sleep(float(os.environ.get("OPENLY_PAUSE", "4.5")))  # free tier: ~15 requests/min
-        return r.json()["choices"][0]["message"]["content"]
+        if r.status_code >= 400:
+            # Body explains bad key / model errors; the key itself is in a header, not echoed.
+            raise RuntimeError(f"Gemini {r.status_code}: {r.text[:300]}")
+        time.sleep(float(os.environ.get("OPENLY_PAUSE", "6")))  # free tier: ~10 requests/min
+        parts = r.json()["candidates"][0]["content"]["parts"]
+        return "".join(p.get("text", "") for p in parts)
     raise RateLimited("retries exhausted")
 
 

@@ -100,6 +100,7 @@ def main():
         fresh = fresh[:args.limit]
 
     stats = {"published": 0, "review": 0, "skipped": 0, "error": 0}
+    failed_in_row = 0
     for i, (key, c) in enumerate(fresh, 1):
         t0 = time.time()
         try:
@@ -110,7 +111,12 @@ def main():
         except Exception as e:
             print(f"[{i}/{len(fresh)}] ERROR {c['title'][:60]}: {e!r}")
             stats["error"] += 1
+            failed_in_row += 1
+            if failed_in_row >= 5:
+                print("5 errors in a row: the model looks down, stopping.")
+                break
             continue  # not marked seen -> retried next run
+        failed_in_row = 0
         if not card.get("relevant"):
             seen[key] = "irrelevant"
             stats["skipped"] += 1

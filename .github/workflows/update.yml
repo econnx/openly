@@ -9,7 +9,6 @@ on:
 
 permissions:
   contents: write
-  models: read
   pages: write
   id-token: write
 
@@ -33,8 +32,9 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
       - name: Run pipeline
         env:
-          OPENLY_LLM: github
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENLY_LLM: gemini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENLY_MODEL: ${{ vars.OPENLY_MODEL }} # optional override
         run: python -u -m pipeline.run --limit 120
       - name: Commit data
         run: |

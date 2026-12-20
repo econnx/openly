@@ -12,7 +12,7 @@ sources.yaml → collect → dedupe → AI extract (Ollama) → validate → dat
 
 - `pipeline/` — Python collector. RSS feeds + Devpost API → structured cards (type, eligibility by citizenship, level, deadline, funding, official link, summary in EN/UK). Unsure cards go to a review queue.
 - `web/` — Next.js static site (UA/EN) on GitHub Pages.
-- `.github/workflows/update.yml` — every 2 days collects with GitHub Models, commits `data/` and redeploys the site. Locally the pipeline uses Ollama (`OPENLY_LLM=ollama`, default).
+- `.github/workflows/update.yml` — every 2 days collects with Gemini (repo secret `GEMINI_API_KEY`), commits `data/` and redeploys the site. Locally the pipeline uses Ollama (`OPENLY_LLM=ollama`, default).
 
 ## Run locally
 
