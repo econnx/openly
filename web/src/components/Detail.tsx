@@ -4,6 +4,7 @@ import type { Opportunity } from "@/lib/types";
 import { useI18n } from "@/lib/i18n";
 import { countryName, eligibility, flag } from "@/lib/geo";
 import { useProfile } from "@/lib/prefs";
+import Subscribe from "./Subscribe";
 import { Countdown, EligibilityBadge, SaveButton, TYPE_COLOR, TypeChip } from "./Card";
 
 function downloadIcs(o: Opportunity) {
@@ -85,6 +86,8 @@ export default function Detail({ o }: { o: Opportunity }) {
           )}
         </div>
       </div>
+
+      {o.deadline && <div className="fade-up mt-6" style={{ animationDelay: "60ms" }}><Subscribe variant="deadline" id={o.id} /></div>}
 
       <dl className="fade-up mt-6 grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2" style={{ animationDelay: "100ms" }}>
         {facts.map(([k, v], i) => (

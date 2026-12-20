@@ -1,5 +1,6 @@
 """Collectors: turn each source into raw candidates {source, url, title, text, links}."""
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 import feedparser
@@ -79,7 +80,28 @@ def from_devpost(src, http):
             break
 
 
-COLLECTORS = {"rss": from_rss, "devpost": from_devpost}
+def from_telegram(src, http):
+    """Public channel web preview t.me/s/<channel>: last ~20 posts."""
+    max_age = src.get("max_age_days", 21)
+    soup = BeautifulSoup(http.get(f"https://t.me/s/{src['channel']}").text, "lxml")
+    for m in soup.select(".tgme_widget_message"):
+        body, when = m.select_one(".tgme_widget_message_text"), m.select_one(".tgme_widget_message_date time[datetime]")
+        if not body or not when:
+            continue
+        if (datetime.now(timezone.utc) - datetime.fromisoformat(when["datetime"])).days > max_age:
+            continue
+        text, links = html_to_text(str(body))
+        text = re.sub(r"[\u200b-\u200f\ufeff]", "", text)
+        title = next((line for line in text.split("\n") if re.search(r"\w{3}", line)), "")
+        yield {
+            "source": src["id"], "source_name": src["name"],
+            "url": f"https://t.me/{m['data-post']}", "title": title[:120],
+            "text": text, "links": [l for l in links if "t.me/" not in l["url"]],
+            "published": when["datetime"],
+        }
+
+
+COLLECTORS = {"rss": from_rss, "devpost": from_devpost, "telegram": from_telegram}
 
 
 def collect_all(only=None):

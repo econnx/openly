@@ -5,6 +5,7 @@ import { useI18n } from "@/lib/i18n";
 import { CITIZENSHIPS, countryName, daysLeft, eligibility, flag } from "@/lib/geo";
 import { useMounted, useProfile, useStored } from "@/lib/prefs";
 import Card, { TYPE_COLOR } from "./Card";
+import Subscribe from "./Subscribe";
 
 const TYPES: OppType[] = ["scholarship", "exchange", "summer_school", "hackathon", "competition",
   "internship", "fellowship", "conference", "course", "volunteering", "grant"];
@@ -150,6 +151,9 @@ export default function Explorer({ items }: { items: Opportunity[] }) {
         ) : (
           <div className="rounded-3xl border border-dashed border-line-2 p-16 text-center text-muted">{t.empty}</div>
         )}
+      </section>
+      <section className="mx-auto mt-16 max-w-7xl px-4 sm:px-6">
+        <Subscribe variant="digest" />
       </section>
     </main>
   );

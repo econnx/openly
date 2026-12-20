@@ -43,6 +43,18 @@ const dict = {
     savedEmpty: "Ти ще нічого не зберіг. Натисни ♡ на картці — і вона з'явиться тут.",
     levelNames: { school: "Школярі", bachelor: "Бакалаврат", master: "Магістратура", phd: "Аспірантура", graduate: "Випускники" },
     updated: "Оновлено",
+    sub: {
+      digestA: "Щопонеділка —", digestB: "5 нових можливостей під тебе",
+      digestSub: "Підберемо за твоїм громадянством, рівнем та інтересами. І нагадаємо про збережені дедлайни.",
+      deadlineTitle: "Нагадати про дедлайн",
+      deadlineSub: "Напишемо за 7 днів і за 1 день до кінця подачі.",
+      cta: "Підписатися",
+      checkInbox: "Перевір пошту і підтверди підписку.",
+      privacy: "Без спаму. Відписатися можна в один клік у кожному листі.",
+      remindPrompt: "Нагадати на пошту за 7 днів і за 1 день до дедлайну?",
+      remindBtn: "Нагадати",
+      willRemind: (e: string) => `✓ Нагадаємо на ${e} за 7 днів і за 1 день до дедлайну.`,
+    },
   },
   en: {
     tagline: "A world of opportunities. Open to you.",
@@ -83,6 +95,18 @@ const dict = {
     savedEmpty: "Nothing saved yet. Tap ♡ on a card and it will show up here.",
     levelNames: { school: "School students", bachelor: "Bachelor's", master: "Master's", phd: "PhD", graduate: "Graduates" },
     updated: "Updated",
+    sub: {
+      digestA: "Every Monday —", digestB: "5 new opportunities for you",
+      digestSub: "Picked for your citizenship, level and interests. Plus reminders for the deadlines you saved.",
+      deadlineTitle: "Remind me about the deadline",
+      deadlineSub: "We'll email you 7 days and 1 day before applications close.",
+      cta: "Subscribe",
+      checkInbox: "Check your inbox and confirm.",
+      privacy: "No spam. Unsubscribe in one click from any email.",
+      remindPrompt: "Get an email 7 days and 1 day before the deadline?",
+      remindBtn: "Remind me",
+      willRemind: (e: string) => `✓ We'll remind you at ${e} 7 days and 1 day before.`,
+    },
   },
 };
 

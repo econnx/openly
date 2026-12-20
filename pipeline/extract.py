@@ -23,12 +23,15 @@ LEVELS = ["school", "bachelor", "master", "phd", "graduate"]
 FIELDS = ["any", "stem", "it", "business", "economics", "social", "humanities",
           "arts", "law", "health", "environment", "media"]
 
-PROMPT = """You turn a post about an opportunity for young people into one JSON object.
-Today is {today}. Read the post and answer ONLY with JSON, no markdown, no comments.
+PROMPT = """You extract opportunities for young people from a post into JSON.
+Today is {today}. Answer ONLY with JSON, no markdown, no comments.
 
-Schema:
+Include only open opportunities that a school student, university student or recent graduate (age ~14-30) can apply to: scholarship, exchange, summer school, hackathon, competition, internship, fellowship, youth conference, free course, volunteering, grant for individuals.
+Leave out regular full-time jobs, news, results, guides/articles, grants only for organisations/NGOs/companies, events that already closed.
+A post may describe one opportunity, several (a digest, max 8), or none.
+
+Return {{"opportunities": [...]}} (empty list if none). Each item:
 {{
-  "relevant": true if this is an open opportunity that a school student, university student or recent graduate (age ~14-30) can apply to (scholarship, exchange, summer school, hackathon, competition, internship, fellowship, youth conference, free course, volunteering, grant for individuals). false for regular full-time jobs, news, results, grants only for organisations/NGOs/companies, events that already closed,
   "type": one of {types},
   "title": short clear name of the programme (max 80 chars, no "Apply now", no year spam),
   "organizer": organisation running it,
@@ -132,13 +135,22 @@ def _json(text):
     return json.loads(text[start:end + 1])
 
 
+def _cards(data):
+    if isinstance(data, list):
+        return data
+    if "opportunities" in data:
+        return data["opportunities"] or []
+    return [data] if data.get("title") else []  # model ignored the wrapper
+
+
 def extract(c):
+    """Returns a list of cards (0..n) found in one post."""
     links = "\n".join(f"- {l['text']}: {l['url']}" for l in c.get("links", [])[:25]) or "(none)"
     prompt = PROMPT.format(
         today=date.today().isoformat(), types=TYPES, levels=LEVELS, fields=FIELDS,
         title=c["title"], published=c.get("published", ""), text=c["text"][:6000], links=links)
     try:
-        return _json(_chat(prompt))
+        return _cards(_json(_chat(prompt)))
     except (ValueError, json.JSONDecodeError):
         # One retry: models sometimes break JSON on long posts.
-        return _json(_chat(prompt + "\nReturn strictly valid JSON."))
+        return _cards(_json(_chat(prompt + "\nReturn strictly valid JSON.")))

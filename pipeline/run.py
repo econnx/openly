@@ -73,7 +73,6 @@ def validate(card, cand):
         "source_url": cand["url"], "image": cand.get("image"),
         "found_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     })
-    card.pop("relevant", None)
     return card, problems
 
 
@@ -104,7 +103,7 @@ def main():
     for i, (key, c) in enumerate(fresh, 1):
         t0 = time.time()
         try:
-            card = extract(c)
+            cards = extract(c)
         except RateLimited as e:
             print(f"Rate limit reached, stopping for now: {e}")
             break
@@ -117,16 +116,17 @@ def main():
                 break
             continue  # not marked seen -> retried next run
         failed_in_row = 0
-        if not card.get("relevant"):
+        if not cards:
             seen[key] = "irrelevant"
             stats["skipped"] += 1
             print(f"[{i}/{len(fresh)}] skip   {c['title'][:70]}")
-        else:
+        outcomes = []
+        for card in cards:
             card, problems = validate(card, c)
             if norm_title(card["title"]) in titles or "deadline passed" in problems:
-                seen[key] = "duplicate" if norm_title(card["title"]) in titles else "expired"
+                outcome = "duplicate" if norm_title(card["title"]) in titles else "expired"
                 stats["skipped"] += 1
-                print(f"[{i}/{len(fresh)}] {seen[key]:<7}{card['title'][:70]}")
+                print(f"[{i}/{len(fresh)}] {outcome:<7}{card['title'][:70]}")
             else:
                 titles.add(norm_title(card["title"]))
                 if problems:
@@ -136,9 +136,12 @@ def main():
                 else:
                     published[card["id"]] = card
                     stats["published"] += 1
-                seen[key] = card["id"]
+                outcome = card["id"]
                 print(f"[{i}/{len(fresh)}] {'REVIEW' if problems else 'OK':<7}{card['title'][:70]}"
                       f"  {'; '.join(problems)}  ({time.time() - t0:.0f}s)")
+            outcomes.append(outcome)
+        if cards:
+            seen[key] = outcomes[0] if len(outcomes) == 1 else outcomes
         # Save as we go: a long run can be stopped any time.
         save(PUBLISHED, list(published.values()))
         save(REVIEW, list(review.values()))

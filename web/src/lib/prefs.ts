@@ -40,3 +40,6 @@ export function useMounted() {
   useEffect(() => setM(true), []);
   return m;
 }
+
+export const useSubscription = () =>
+  useStored<{ email: string; token: string } | null>("openly.subscription", null);

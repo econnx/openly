@@ -1,6 +1,7 @@
 # Where Openly looks for opportunities.
 # kind: rss      — RSS/Atom feed, full post text is read from the feed
 #       devpost  — Devpost public hackathon API (open hackathons)
+#       telegram — public channel web preview (t.me/s/<channel>), posts from the last 3 weeks
 # Aggregators are used for discovery only: we write our own summary
 # and always link to the official page when the post contains it.
 
@@ -38,6 +39,27 @@
   name: Erasmus+ Україна
   kind: rss
   url: https://erasmusplus.org.ua/feed/
+
+- id: opportunitiescircle
+  name: Opportunities Circle
+  kind: rss
+  url: https://www.opportunitiescircle.com/feed/
+
+# Ukrainian Telegram channels — most Ukrainian opportunities are posted there.
+- id: tg-unicompass
+  name: UniCompass
+  kind: telegram
+  channel: unicompass
+
+- id: tg-univwork
+  name: UNI WORK
+  kind: telegram
+  channel: univwork
+
+- id: tg-houseofeurope
+  name: House of Europe
+  kind: telegram
+  channel: houseofeurope
 
 - id: devpost
   name: Devpost
