@@ -91,25 +91,36 @@ def _chat(prompt):
     return r.json()["message"]["content"]
 
 
+# Extraction needs no long reasoning; dropped automatically if a model rejects the option.
+THINKING = {"thinkingConfig": {"thinkingLevel": "low"}}
+
+
 def _chat_gemini(prompt):
-    for attempt in range(3):
-        r = httpx.post(f"{GEMINI}/models/{model()}:generateContent", timeout=120,
+    global THINKING
+    for attempt in range(5):
+        r = httpx.post(f"{GEMINI}/models/{model()}:generateContent", timeout=180,
                        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json={
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json", **THINKING},
         })
-        if r.status_code == 429:
-            if attempt == 2:
-                raise RateLimited(r.text[:300])
-            time.sleep(60)  # per-minute quota; a daily one won't clear and ends the run above
+        if r.status_code == 400 and THINKING and "think" in r.text.lower():
+            THINKING = {}
+            continue
+        if r.status_code in (429, 500, 503):
+            # Per-minute quota or "high demand": wait and retry. A daily quota won't clear and ends the run.
+            if attempt == 4:
+                if r.status_code == 429:
+                    raise RateLimited(r.text[:300])
+                raise RuntimeError(f"Gemini {r.status_code} after retries")
+            time.sleep(30 * (attempt + 1))
             continue
         if r.status_code >= 400:
             # Body explains bad key / model errors; the key itself is in a header, not echoed.
             raise RuntimeError(f"Gemini {r.status_code}: {r.text[:300]}")
         time.sleep(float(os.environ.get("OPENLY_PAUSE", "6")))  # free tier: ~10 requests/min
         parts = r.json()["candidates"][0]["content"]["parts"]
-        return "".join(p.get("text", "") for p in parts)
-    raise RateLimited("retries exhausted")
+        return "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    raise RuntimeError("Gemini: retries exhausted")
 
 
 def _json(text):
