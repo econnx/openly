@@ -1,0 +1,46 @@
+# Where Openly looks for opportunities.
+# kind: rss      — RSS/Atom feed, full post text is read from the feed
+#       devpost  — Devpost public hackathon API (open hackathons)
+# Aggregators are used for discovery only: we write our own summary
+# and always link to the official page when the post contains it.
+
+- id: opportunitiesforyouth
+  name: Opportunities for Youth
+  kind: rss
+  url: https://opportunitiesforyouth.org/feed/
+
+- id: opportunitydesk
+  name: Opportunity Desk
+  kind: rss
+  url: https://opportunitydesk.org/feed/
+
+- id: scholars4dev
+  name: Scholars4Dev
+  kind: rss
+  url: https://www.scholars4dev.com/feed/
+
+- id: mladiinfo
+  name: Mladiinfo
+  kind: rss
+  url: https://mladiinfo.eu/feed/
+
+- id: opportunitiescorners
+  name: Opportunities Corners
+  kind: rss
+  url: https://www.opportunitiescorners.com/feed/
+
+- id: usembassy-ua
+  name: U.S. Embassy in Ukraine
+  kind: rss
+  url: https://ua.usembassy.gov/feed/
+
+- id: erasmusplus-ua
+  name: Erasmus+ Україна
+  kind: rss
+  url: https://erasmusplus.org.ua/feed/
+
+- id: devpost
+  name: Devpost
+  kind: devpost
+  url: https://devpost.com/api/hackathons
+  max_pages: 6

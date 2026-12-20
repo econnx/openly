@@ -1,0 +1,502 @@
+[
+ {
+  "type": "scholarship",
+  "title": "WiDS Scholarship and CGAI Fellowship 2027",
+  "organizer": "WiDS",
+  "summary_en": "This scholarship provides financial support for women pursuing educational and career goals in Canada's defence and security sectors. It is designed to encourage women to enter and succeed in these specific fields.",
+  "summary_uk": "Ця стипендія надає фінансову підтримку жінкам, які прагнуть досягти освітніх та кар'єрних цілей у секторах оборони та безпеки Канади. Вона розроблена для заохочення жінок до вступу та успішної роботи у цих конкретних сферах.",
+  "host_countries": [
+   "CA"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "stem",
+   "it"
+  ],
+  "funding": "partial",
+  "benefit_en": "Scholarship funding for education and career goals",
+  "benefit_uk": "Стипендійне фінансування для навчання та кар'єрних цілей",
+  "deadline": "2026-12-31",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.9,
+  "id": "wids-scholarship-and-cgai-fellowship-2027",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
+  "image": null,
+  "found_at": "2026-12-20T19:19:18+00:00"
+ },
+ {
+  "type": "internship",
+  "title": "Emerson Collective Summer Internship Programme 2027",
+  "organizer": "Emerson Collective",
+  "summary_en": "A paid eight-week summer internship for undergraduate students to work on social impact projects in fields like education, climate, and health. Participants receive $25 per hour and potential allowances for travel, housing, and commuting.",
+  "summary_uk": "Платна восьмитижнева літня стажування для студентів бакалавріату для роботи над проєктами соціального впливу у сферах освіти, клімату та охорони здоров'я. Учасники отримують 25 доларів на годину та можливі додаткові виплати на проживання, проїзд та обід.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any"
+  ],
+  "funding": "stipend",
+  "benefit_en": "$25 per hour + allowances",
+  "benefit_uk": "25 доларів на годину + додаткові виплати",
+  "deadline": "2027-01-05",
+  "start_date": "2027-06-08",
+  "language": "en",
+  "apply_url": "https://www.emersoncollective.com/careers",
+  "confidence": 1.0,
+  "id": "emerson-collective-summer-internship-programme-2027",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
+  "image": null,
+  "found_at": "2026-12-20T19:13:28+00:00"
+ },
+ {
+  "type": "internship",
+  "title": "Government Economic Service Degree Apprenticeship Programme",
+  "organizer": "HM Treasury",
+  "summary_en": "This programme offers a fee-free economics degree combined with practical work experience within the UK government. It is designed for individuals looking to build a career in economics and public policy.",
+  "summary_uk": "Ця програма пропонує безкоштовний ступінь з економіки у поєднанні з практичним досвідом роботи в уряді Великої Британії. Вона розроблена для тих, хто прагне побудувати кар'єру в галузі економіки та державної політики.",
+  "host_countries": [
+   "GB"
+  ],
+  "citizenship": [
+   "UNKNOWN"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "economics",
+   "business",
+   "social"
+  ],
+  "funding": "stipend",
+  "benefit_en": "Fee-free economics degree + government employment",
+  "benefit_uk": "Безкоштовний ступінь з економіки + працевлаштування в уряді",
+  "deadline": "2027-01-06",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.9,
+  "id": "government-economic-service-degree-apprenticeship-programme",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/",
+  "image": null,
+  "found_at": "2026-12-20T19:14:26+00:00"
+ },
+ {
+  "type": "scholarship",
+  "title": "Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement",
+  "organizer": "European Union",
+  "summary_en": "This fully funded master's programme offers students a monthly stipend and tuition coverage to study humanitarian action and global health across Europe and Africa. It is designed for graduates and professionals aiming to work in emergency response and displacement contexts.",
+  "summary_uk": "Ця повністю фінансована магістерська програма пропонує студентам щомісячну стипендію та покриття вартості навчання для вивчення гуманітарної діяльності та глобального здоров'я в Європі та Африці. Вона розрахована на випускників та фахівців, які прагнуть працювати у сферах реагування на надзвичайні ситуації та переміщення населення.",
+  "host_countries": [
+   "EU",
+   "DZ",
+   "EG",
+   "ET",
+   "KE",
+   "MA",
+   "NG",
+   "ZA"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "master",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "humanities",
+   "health",
+   "social"
+  ],
+  "funding": "full",
+  "benefit_en": "Full tuition coverage + €1,400 monthly stipend + 24 months insurance",
+  "benefit_uk": "Повне покриття вартості навчання + стипендія €1,400 на місяць + 24 місяці страхування",
+  "deadline": "2027-01-07",
+  "start_date": null,
+  "language": "en",
+  "apply_url": "https://humanresponse.eu/applications1/",
+  "confidence": 1.0,
+  "id": "erasmus-mundus-joint-master-in-coordinated-humanitarian-response-healt",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
+  "image": null,
+  "found_at": "2026-12-20T19:17:35+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "AILA International Fellowship 2027",
+  "organizer": "CSIS",
+  "summary_en": "Participants join an intensive week of leadership workshops, expert conversations, and networking to develop innovative solutions. It is designed for global leaders looking to gain an agile mindset and leadership tools.",
+  "summary_uk": "Учасники долучаються до інтенсивного тижневого навчання з лідерських воркшопів, розмов з експертами та нетворкінгу для розробки інноваційних рішень. Програма призначена для майбутніх лідерів, які прагнуть розвинути гнучкий мислення та лідерські навички.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any"
+  ],
+  "funding": "free",
+  "benefit_en": "Leadership workshops and expert networking",
+  "benefit_uk": "Лідерські воркшопи та нетворкінг з експертами",
+  "deadline": "2027-01-11",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.9,
+  "id": "aila-international-fellowship-2027",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
+  "image": null,
+  "found_at": "2026-12-20T19:19:59+00:00"
+ },
+ {
+  "type": "course",
+  "title": "UNIDIR Women in AI Bootcamp: Nairobi Edition",
+  "organizer": "United Nations Institute for Disarmament Research (UNIDIR)",
+  "summary_en": "An intensive three-day training for women diplomats and government representatives on AI governance in the military domain. Participants gain specialized knowledge on international security, ethics, and policy regarding emerging technologies.",
+  "summary_uk": "Інтенсивний триденний тренінг для жінок-дипломатів та представниць уряду щодо управління штучним інтелектом у військовій сфері. Учасниці отримають спеціальні знання з міжнародної безпеки, етики та політики щодо нових технологій.",
+  "host_countries": [
+   "KE"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "it",
+   "social",
+   "law",
+   "humanities"
+  ],
+  "funding": "free",
+  "benefit_en": "Free training + potential travel/accommodation support",
+  "benefit_uk": "Безкоштовне навчання + можлива підтримка витрат на проїзд та проживання",
+  "deadline": "2027-01-20",
+  "start_date": "2027-04-11",
+  "language": "en",
+  "apply_url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2zWeD09UYE-9zF6kFubccCVMH3ilEX5PnrT11N4dyedUOTBYTkJDTEZRQk4xUklEVDZYSTA5T0JUSiQlQCN0PWcu",
+  "confidence": 0.9,
+  "id": "unidir-women-in-ai-bootcamp-nairobi-edition",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
+  "image": null,
+  "found_at": "2026-12-20T19:16:29+00:00"
+ },
+ {
+  "type": "competition",
+  "title": "Columbia University Human Rights Essay Contest",
+  "organizer": "Institute for the Study of Human Rights (ISHR) at Columbia University",
+  "summary_en": "Students currently enrolled at Columbia University can submit academic papers on human rights to win cash prizes and a presentation opportunity. The contest recognizes outstanding research across all academic disciplines.",
+  "summary_uk": "Студенти, які навчаються в Університеті Колумбії, можуть подавати наукові роботи на тему прав людини, щоб виграти грошові призи та можливість презентації. Конкурс визнає видатні дослідження в будь-яких академічних дисциплінах.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "UNKNOWN"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any"
+  ],
+  "funding": "prize",
+  "benefit_en": "Up to $700 cash prize and a Research Poster Session presentation",
+  "benefit_uk": "Грошовий приз до $700 та можливість презентації на Research Poster Session",
+  "deadline": "2027-01-22",
+  "start_date": null,
+  "language": "en",
+  "apply_url": "https://humanrights.columbia.edu/content/essay-contest",
+  "confidence": 1.0,
+  "id": "columbia-university-human-rights-essay-contest",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
+  "image": null,
+  "found_at": "2026-12-20T19:15:27+00:00"
+ },
+ {
+  "type": "competition",
+  "title": "Africa AiPreneur Prize 2027",
+  "organizer": "Cassava Technologies and AISCA",
+  "summary_en": "This competition offers a $200,000 grand prize for AI builders and entrepreneurs in Africa. It is designed for individuals or teams developing AI solutions on African infrastructure.",
+  "summary_uk": "Цей конкурс пропонує головний приз у розмірі 200 000 доларів для розробників та підприємців у сфері штучного інтелекту в Африці. Він призначений для осіб або команд, які створюють рішення на основі ШІ на африканській інфраструктурі.",
+  "host_countries": [
+   "AO",
+   "DZ",
+   "EG",
+   "ET",
+   "GH",
+   "KE",
+   "NG",
+   "RW",
+   "SN",
+   "TZ",
+   "ZA"
+  ],
+  "citizenship": [
+   "AFRICA"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "it",
+   "stem",
+   "business"
+  ],
+  "funding": "prize",
+  "benefit_en": "$200,000 grand prize",
+  "benefit_uk": "Головний приз 200 000 доларів",
+  "deadline": "2027-01-22",
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.9,
+  "id": "africa-aipreneur-prize-2027",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
+  "image": null,
+  "found_at": "2026-12-20T19:18:56+00:00"
+ },
+ {
+  "type": "scholarship",
+  "title": "Erasmus Mundus Joint Master’s: FIPDes and BIOCEB",
+  "organizer": "AgroParisTech",
+  "summary_en": "Two Erasmus Mundus Joint Master's programmes offering advanced education in food innovation and bio-based industries. These programmes are designed for students seeking international academic cooperation and professional expertise in biotechnology and food science.",
+  "summary_uk": "Два спільні магістерські програми Erasmus Mundus, що пропонують вищу освіту у сферах інновацій у харчуванні та біотехнологій. Програми призначені для студентів, які прагнуть отримати міжнародний академічний досвід та професійні знання у сфері біотехнологій та харчових наук.",
+  "host_countries": [
+   "FR"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "master"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "stem",
+   "it",
+   "business",
+   "environment"
+  ],
+  "funding": "full",
+  "benefit_en": "Erasmus Mundus scholarship (full funding)",
+  "benefit_uk": "Стипендія Erasmus Mundus (повне фінансування)",
+  "deadline": "2027-01-25",
+  "start_date": null,
+  "language": "en",
+  "apply_url": "https://candidatures-erasmusmundus.agroparistech.fr/inscription",
+  "confidence": 0.9,
+  "id": "erasmus-mundus-joint-master-s-fipdes-and-bioceb",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
+  "image": null,
+  "found_at": "2026-12-20T19:12:59+00:00"
+ },
+ {
+  "type": "internship",
+  "title": "Jewish Healthcare Foundation Summer Internship Program",
+  "organizer": "Jewish Healthcare Foundation",
+  "summary_en": "A 12-week paid internship in Pittsburgh for graduate students to gain experience in healthcare innovation, policy, and philanthropy. Participants work on real-world projects and receive professional mentorship.",
+  "summary_uk": "12-тижнева оплачувана стажувальна програма в Піттсбурзі для аспірантів, що дає досвід у сфері інновацій охорони здоров'я, політики та філантропії. Учасники працюють над реальними проєктами та отримують професійний менторський супровід.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "UNKNOWN"
+  ],
+  "levels": [
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any",
+   "health",
+   "it",
+   "business",
+   "social"
+  ],
+  "funding": "stipend",
+  "benefit_en": "Paid internship (32 hours/week) + professional mentorship",
+  "benefit_uk": "Оплачуване стажування (32 години на тиждень) + професійний менторський супровід",
+  "deadline": "2027-02-12",
+  "start_date": "2027-05-24",
+  "language": "en",
+  "apply_url": "https://jhf.org/internships",
+  "confidence": 1.0,
+  "id": "jewish-healthcare-foundation-summer-internship-program",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
+  "image": null,
+  "found_at": "2026-12-20T19:13:59+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "Hallie Ford Fellowships in the Visual Arts",
+  "organizer": "The Ford Family Foundation",
+  "summary_en": "This fellowship provides financial support and professional development for promising visual artists in Oregon. It is designed to help artists develop their creative practices and gain professional recognition.",
+  "summary_uk": "Ця стипендія надає фінансову підтримку та можливості для професійного розвитку перспективним художникам у штаті Орегон. Вона призначена для того, щоб допомогти митцям розвивати свою творчу практику та здобувати професійне визнання.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "US"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "arts"
+  ],
+  "funding": "stipend",
+  "benefit_en": "Up to $35,000 fellowship award",
+  "benefit_uk": "Стипендія до $35,000",
+  "deadline": null,
+  "start_date": null,
+  "language": "en",
+  "apply_url": "https://www.tfff.org/visual-arts",
+  "confidence": 0.9,
+  "id": "hallie-ford-fellowships-in-the-visual-arts",
+  "source": "opportunitiesforyouth",
+  "source_name": "Opportunities for Youth",
+  "source_url": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+  "image": null,
+  "found_at": "2026-12-20T19:15:54+00:00"
+ },
+ {
+  "type": "scholarship",
+  "title": "University of Nottingham Developing Solutions Masters Scholarship",
+  "organizer": "University of Nottingham",
+  "summary_en": "This scholarship provides 50% to 100% funding for international students pursuing a full-time master's degree in the UK. It is aimed at students from Africa, India, and selected Commonwealth countries who want to contribute to their home countries' development.",
+  "summary_uk": "Ця стипендія забезпечує фінансування від 50% до 100% для іноземних студентів, які прагнуть здобути ступінь магістра у Великобританії. Вона призначена для студентів з Африки, Індії та окремих країн Співдружництва Співності Націй (Commonwealth), які хочуть сприяти розвитку своїх країн.",
+  "host_countries": [
+   "GB"
+  ],
+  "citizenship": [
+   "AFRICA",
+   "ASIA",
+   "COMMONWEALTH"
+  ],
+  "levels": [
+   "master"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any"
+  ],
+  "funding": "partial",
+  "benefit_en": "50% or 100% tuition fee coverage",
+  "benefit_uk": "Покриття 50% або 100% вартості навчання",
+  "deadline": null,
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.8,
+  "id": "university-of-nottingham-developing-solutions-masters-scholarship",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+  "image": null,
+  "found_at": "2026-12-20T19:18:00+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "Coasted Code STEM Educators Fellowship 2027",
+  "organizer": "Coasted Code",
+  "summary_en": "This fellowship provides training and support for teachers and early-career educators to integrate coding, AI, and STEM into school curricula. It is designed for those looking to enhance their teaching skills in robotics and technology.",
+  "summary_uk": "Ця стипендія надає навчання та підтримку вчителям та освітянам на початку кар'єри для впровадження програмування, ШІ та STEM у шкільні навчальні плани. Вона розрахована на тих, хто прагне покращити свої навички викладання робототехніки та технологій.",
+  "host_countries": [
+   "ONLINE"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "stem",
+   "it"
+  ],
+  "funding": "free",
+  "benefit_en": "Training and support from Coasted Code team",
+  "benefit_uk": "Навчання та підтримка від команди Coasted Code",
+  "deadline": null,
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.8,
+  "id": "coasted-code-stem-educators-fellowship-2027",
+  "source": "opportunitydesk",
+  "source_name": "Opportunity Desk",
+  "source_url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
+  "image": null,
+  "found_at": "2026-12-20T19:20:20+00:00"
+ }
+]
