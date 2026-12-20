@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 5 */2 * *" # every 2 days, 05:00 UTC
   workflow_dispatch:
+    inputs:
+      limit:
+        description: Max new posts to process
+        default: "120"
   push:
     branches: [main]
 
@@ -35,7 +39,7 @@ jobs:
           OPENLY_LLM: gemini
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENLY_MODEL: ${{ vars.OPENLY_MODEL }} # optional override
-        run: python -u -m pipeline.run --limit 120
+        run: python -u -m pipeline.run --limit ${{ inputs.limit || '120' }}
       - name: Commit data
         run: |
           git config user.name "econnx"
