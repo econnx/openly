@@ -670,5 +670,164 @@
   "source_url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
   "image": null,
   "found_at": "2026-12-20T19:20:20+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "International Volunteer Fellowship Azerbaijan 2027",
+  "organizer": "International Volunteer Fellowship",
+  "summary_en": "This five-day fellowship offers international cultural exchange and leadership development for youth leaders and students in Baku. Participants will connect with global changemakers and develop community leadership skills.",
+  "summary_uk": "Ця п'ятиденна стипендіальна програма пропонує міжнародний культурний обмін та розвиток лідерських навичок для молоді в Баку. Учасники налагодять зв'язки з однодумцями з усього світу та розвиватимуть лідерські якості.",
+  "host_countries": [
+   "AZ"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "any"
+  ],
+  "funding": "full",
+  "benefit_en": "Fully funded participation, accommodation, and program access",
+  "benefit_uk": "Повне фінансування участі, проживання та доступ до програми",
+  "deadline": null,
+  "start_date": "2027-04-23",
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.8,
+  "id": "international-volunteer-fellowship-azerbaijan-2027",
+  "source": "opportunitiescorners",
+  "source_name": "Opportunities Corners",
+  "source_url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
+  "image": null,
+  "found_at": "2026-12-23T12:51:52+00:00"
+ },
+ {
+  "type": "conference",
+  "title": "19th APNG Camp 2027 in Malaysia",
+  "organizer": "Asia Pacific Next Generation (APNG)",
+  "summary_en": "APNG Camp is a fully funded three-day youth event focusing on internet governance, resilience, and leadership. It is open to young leaders and students interested in shaping the future of the internet.",
+  "summary_uk": "APNG Camp — це повністю фінансований триденний молодіжний табір, присвячений управлінню інтернетом, його стійкості та лідерству. Захід відкритий для молодих лідерів та студентів, зацікавлених у майбутньому інтернет-технологій.",
+  "host_countries": [
+   "MY"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": 35,
+  "fields": [
+   "it",
+   "stem",
+   "social",
+   "media",
+   "law"
+  ],
+  "funding": "full",
+  "benefit_en": "Fully funded participation (travel, accommodation, and camp access)",
+  "benefit_uk": "Повне фінансування (проїзд, проживання та участь у програмі)",
+  "deadline": null,
+  "start_date": "2027-03-05",
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.7,
+  "id": "19th-apng-camp-2027-in-malaysia",
+  "source": "opportunitiescorners",
+  "source_name": "Opportunities Corners",
+  "source_url": "https://opportunitiescorners.com/19th-apng-camp-2027-in-malaysia/",
+  "image": null,
+  "found_at": "2026-12-23T12:52:17+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "MATS Summer 2027 Research Fellowship",
+  "organizer": "Machine Learning Alignment & Theory Scholars (MATS)",
+  "summary_en": "This 12-week fully funded fellowship offers mentorship and research experience in AI safety, alignment, security, and governance. It is open to aspiring researchers worldwide.",
+  "summary_uk": "Ця 12-тижнева повністю фінансована дослідницька стипендія пропонує менторство та досвід досліджень у сфері безпеки штучного інтелекту, узгодження та управління ШІ. Програма відкрита для дослідників з усього світу.",
+  "host_countries": [
+   "US"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "it",
+   "stem"
+  ],
+  "funding": "full",
+  "benefit_en": "Fully funded 12-week fellowship",
+  "benefit_uk": "Повне фінансування на час 12-тижневої програми",
+  "deadline": null,
+  "start_date": null,
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.85,
+  "id": "mats-summer-2027-research-fellowship",
+  "source": "opportunitiescorners",
+  "source_name": "Opportunities Corners",
+  "source_url": "https://opportunitiescorners.com/mats-summer-2027-fellowship/",
+  "image": null,
+  "found_at": "2026-12-23T12:53:21+00:00"
+ },
+ {
+  "type": "fellowship",
+  "title": "OHCHR Minorities Fellowship Programme 2027",
+  "organizer": "Office of the United Nations High Commissioner for Human Rights (OHCHR)",
+  "summary_en": "This fully funded 4-5 week fellowship offers training on the UN human rights system and minority rights issues in Geneva. It is aimed at minority rights advocates and defenders worldwide.",
+  "summary_uk": "Ця повністю фінансована 4-5-тижнева стипендіальна програма пропонує навчання з системи захисту прав людини ООН у Женеві. Вона розрахована на активістів і захисників прав меншин з усього світу.",
+  "host_countries": [
+   "CH"
+  ],
+  "citizenship": [
+   "ALL"
+  ],
+  "levels": [
+   "bachelor",
+   "master",
+   "phd",
+   "graduate"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "fields": [
+   "law",
+   "social",
+   "humanities"
+  ],
+  "funding": "full",
+  "benefit_en": "Fully funded (travel, accommodation, living expenses covered)",
+  "benefit_uk": "Повне фінансування (покриття витрат на проїзд, проживання та добові)",
+  "deadline": null,
+  "start_date": "2027-09-01",
+  "language": "en",
+  "apply_url": null,
+  "confidence": 0.8,
+  "id": "ohchr-minorities-fellowship-programme-2027",
+  "source": "opportunitiescorners",
+  "source_name": "Opportunities Corners",
+  "source_url": "https://opportunitiescorners.com/ohchr-minorities-fellowship-2027/",
+  "image": null,
+  "found_at": "2026-12-23T12:55:37+00:00"
  }
 ]
